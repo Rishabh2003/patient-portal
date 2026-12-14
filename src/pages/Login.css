@@ -1,0 +1,99 @@
+/* Center the sign-in card in the browser window. */
+.login-page {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	background-color: #f2f2f2;
+	font-family: Arial, sans-serif;
+}
+
+/* Keep the sign-in form readable and visually grouped. */
+.login-card {
+	width: 320px;
+	padding: 24px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	background-color: white;
+}
+
+.login-card h1 {
+	margin-top: 0;
+	text-align: center;
+}
+
+.login-card form {
+	display: flex;
+	flex-direction: column;
+}
+
+/* Place account-role options beside each other. */
+.role-selector {
+	display: flex;
+	gap: 18px;
+	margin: 8px 0 4px;
+	padding: 0;
+	border: 0;
+}
+
+.role-selector legend {
+	margin-bottom: 8px;
+	font-weight: 700;
+}
+
+.login-card .role-selector label {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0;
+	cursor: pointer;
+}
+
+.login-card .role-option {
+	width: auto;
+	height: auto;
+	margin: 0;
+	accent-color: #168a83;
+}
+
+/* Give labels and controls consistent spacing. */
+.login-card label {
+	margin-top: 12px;
+	margin-bottom: 6px;
+}
+
+.login-card input {
+	height: 38px;
+	padding: 0 8px;
+	border: 1px solid #aaa;
+	border-radius: 4px;
+	box-sizing: border-box;
+}
+
+/* Make the main sign-in action match the portal colors. */
+.login-card button {
+	height: 40px;
+	margin-top: 16px;
+	border: 0;
+	border-radius: 4px;
+	background-color: #168a83;
+	color: white;
+	cursor: pointer;
+}
+
+.login-card p {
+	margin-bottom: 0;
+	text-align: center;
+}
+
+/* Style links and validation messages inside the login card. */
+.auth-link {
+	color: #168a83;
+	text-decoration: none;
+}
+
+.form-error {
+	color: #b42318;
+	font-size: 14px;
+}
